@@ -1,0 +1,34 @@
+// One place for every backend call the dashboard makes.
+
+import { api } from './client.js';
+
+export const authApi = {
+  register: (organizationName, email, password) =>
+    api.post('/api/auth/register', { organizationName, email, password }, { auth: false }),
+  login: (email, password) => api.post('/api/auth/login', { email, password }, { auth: false }),
+  me: () => api.get('/api/me'),
+};
+
+export const documentsApi = {
+  list: () => api.get('/api/documents'),
+  get: (id) => api.get(`/api/documents/${id}`),
+  upload: (file) => {
+    const form = new FormData();
+    form.append('file', file);
+    return api.post('/api/documents', form);
+  },
+  remove: (id) => api.del(`/api/documents/${id}`),
+  reprocess: (id) => api.post(`/api/documents/${id}/reprocess`),
+};
+
+// Backend not built yet (Assistant URL step); paths follow docs/07-api.md.
+export const assistantApi = {
+  get: () => api.get('/api/assistant'),
+  update: (settings) => api.put('/api/assistant', settings),
+  regenerateToken: () => api.post('/api/assistant/token/regenerate'),
+  embedCode: () => api.get('/api/assistant/embed-code'),
+};
+
+export const usageApi = {
+  get: () => api.get('/api/usage'),
+};
