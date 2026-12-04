@@ -83,3 +83,49 @@ label { display: block; margin-bottom: 0.9rem; font-size: 0.92rem; }
   animation: spin 0.8s linear infinite;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
+
+/* knowledge base panel */
+.small { font-size: 0.85rem; }
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.page-head h1 { margin: 0; }
+.usage-pill { font-size: 0.85rem; padding: 0.25rem 0.7rem; border-radius: 999px; background: #e8eefc; color: var(--primary); }
+.usage-pill-full { background: var(--danger-bg); color: var(--danger); }
+
+.dropzone {
+  margin: 1rem 0;
+  padding: 2rem 1rem;
+  text-align: center;
+  background: var(--surface);
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s, background 0.15s;
+}
+.dropzone p { margin: 0.2rem 0; }
+.dropzone-active { border-color: var(--primary); background: #f0f4ff; }
+.dropzone-disabled { opacity: 0.7; }
+
+.notice { background: #e9f7ef; color: #1e7a46; border-radius: var(--radius); padding: 0.6rem 0.8rem; margin-bottom: 0.9rem; }
+.info { margin: 1rem 0; }
+.empty { text-align: center; }
+.empty p { margin: 0.3rem 0; }
+
+.table-card { padding: 0; overflow-x: auto; }
+.doc-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.doc-table th, .doc-table td { padding: 0.7rem 0.9rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+.doc-table th { font-weight: 600; color: var(--muted); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.02em; }
+.doc-table tr:last-child td { border-bottom: 0; }
+.doc-table .num { text-align: right; white-space: nowrap; }
+.doc-name { max-width: 260px; overflow: hidden; text-overflow: ellipsis; word-break: break-word; }
+.failure { margin-top: 0.3rem; color: var(--danger); font-size: 0.82rem; }
+.actions { white-space: nowrap; text-align: right; }
+.actions button { padding: 0.35rem 0.7rem; font-size: 0.85rem; margin-left: 0.4rem; }
+
+button.secondary { background: #eef1f6; color: var(--text); }
+button.secondary:hover:not(:disabled) { background: #e1e5ec; }
+button.danger { background: none; color: var(--danger); border: 1px solid #f1c6c0; }
+button.danger:hover:not(:disabled) { background: var(--danger-bg); }
+
+.badge { display: inline-block; padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.badge-processing { background: #fff4e0; color: #a76200; }
+.badge-ready { background: #e9f7ef; color: #1e7a46; }
+.badge-failed { background: var(--danger-bg); color: var(--danger); }

@@ -17,15 +17,15 @@ The chat widget and `demo-site.html` are plain JS and are not part of this app (
 - [ ] Header shows organization name and email from `GET /api/me`
 - [ ] Logout clears the token; expired token redirects to login
 
-## Step 3 — Knowledge base panel (FR-06, FR-07, FR-08)
-- [ ] Upload: file picker + drag and drop, `.pdf` only, client check ≤ 10 MB before sending
-- [ ] Show the backend message for each error code: `UNSUPPORTED_FILE_TYPE`, `PDF_INVALID`, `PDF_ENCRYPTED`,
+## Step 3 — Knowledge base panel (FR-06, FR-07, FR-08) ✅
+- [x] Upload: file picker + drag and drop, `.pdf` only, client check ≤ 10 MB before sending
+- [x] Show the backend message for each error code: `UNSUPPORTED_FILE_TYPE`, `PDF_INVALID`, `PDF_ENCRYPTED`,
       `PDF_EMPTY`, `PDF_PAGE_LIMIT_EXCEEDED`, `PDF_SIZE_LIMIT_EXCEEDED`, `DOCUMENT_LIMIT_REACHED`, `DOCUMENT_DUPLICATE`
-- [ ] Document table: name, pages, size, status badge (PROCESSING / READY / FAILED), chunks, uploaded at
-- [ ] Poll `GET /api/documents` every few seconds while any document is PROCESSING
-- [ ] "x / 10 documents used"; disable upload at the limit
-- [ ] Delete with confirm; reprocess button on FAILED with the reason (`PDF_NO_TEXT`, `DOCUMENT_PROCESSING_FAILED`)
-- [ ] Empty state for a new organization
+- [x] Document table: name, pages, size, status badge (PROCESSING / READY / FAILED), chunks, uploaded at
+- [x] Poll `GET /api/documents` every few seconds while any document is PROCESSING
+- [x] "x / 10 documents used"; disable upload at the limit
+- [x] Delete with confirm; reprocess button on FAILED with the reason (`PDF_NO_TEXT`, `DOCUMENT_PROCESSING_FAILED`)
+- [x] Empty state for a new organization
 
 ## Step 4 — Assistant (FR-09, FR-10, FR-11) — needs backend "Assistant URL"
 - [ ] Show assistant name, welcome message, public URL; edit and save
