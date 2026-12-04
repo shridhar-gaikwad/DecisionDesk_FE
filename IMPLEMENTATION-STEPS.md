@@ -27,11 +27,12 @@ The chat widget and `demo-site.html` are plain JS and are not part of this app (
 - [x] Delete with confirm; reprocess button on FAILED with the reason (`PDF_NO_TEXT`, `DOCUMENT_PROCESSING_FAILED`)
 - [x] Empty state for a new organization
 
-## Step 4 — Assistant (FR-09, FR-10, FR-11) — needs backend "Assistant URL"
-- [ ] Show assistant name, welcome message, public URL; edit and save
-- [ ] Regenerate token with a warning that the old URL and embed code stop working
-- [ ] Embed code (iframe, optional script) with copy-to-clipboard
-- [ ] "Open assistant" link to `/a/{token}` in a new tab
+## Step 4 — Assistant (FR-09, FR-10, FR-11) ✅
+- [x] Show assistant name, welcome message, public URL; edit and save
+- [x] Regenerate token with a warning that the old URL and embed code stop working
+- [x] Embed code (iframe) with copy-to-clipboard
+- [ ] Optional script embed (FR-27, Could)
+- [x] "Open assistant" link to `/a/{token}` in a new tab
 
 ## Step 5 — Usage (FR-21) — needs backend usage endpoint
 - [ ] Totals: questions asked, answered, not covered by the knowledge base

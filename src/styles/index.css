@@ -129,3 +129,35 @@ button.danger:hover:not(:disabled) { background: var(--danger-bg); }
 .badge-processing { background: #fff4e0; color: #a76200; }
 .badge-ready { background: #e9f7ef; color: #1e7a46; }
 .badge-failed { background: var(--danger-bg); color: var(--danger); }
+
+/* assistant page */
+h2 { font-size: 1.05rem; margin: 0; }
+textarea {
+  font: inherit;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  resize: vertical;
+}
+.stack { display: flex; flex-direction: column; gap: 0.8rem; margin: 1rem 0; }
+.stack label { margin-bottom: 0; }
+.row { display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap; }
+label.checkbox { display: flex; gap: 0.5rem; align-items: center; }
+label.checkbox input { width: auto; margin: 0; }
+
+.button-link {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+}
+.button-link:hover { background: var(--primary-hover); }
+
+.copy-field-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.3rem; }
+.copy-field-label { font-size: 0.92rem; }
+.copy-field-head button { padding: 0.3rem 0.8rem; font-size: 0.85rem; }
+.copy-field input, .copy-field textarea { margin-top: 0; font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; font-size: 0.85rem; background: #fafbfc; }

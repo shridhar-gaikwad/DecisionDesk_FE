@@ -21,12 +21,11 @@ export const documentsApi = {
   reprocess: (id) => api.post(`/api/documents/${id}/reprocess`),
 };
 
-// Backend not built yet (Assistant URL step); paths follow docs/07-api.md.
 export const assistantApi = {
   get: () => api.get('/api/assistant'),
-  update: (settings) => api.put('/api/assistant', settings),
-  regenerateToken: () => api.post('/api/assistant/token/regenerate'),
-  embedCode: () => api.get('/api/assistant/embed-code'),
+  update: (settings) => api.patch('/api/assistant', settings), // { displayName?, welcomeMessage?, demoMode? }
+  regenerateToken: () => api.post('/api/assistant/regenerate-token'),
+  embedCode: () => api.get('/api/assistant/embed-code'), // { assistantUrl, iframe }
 };
 
 export const usageApi = {
