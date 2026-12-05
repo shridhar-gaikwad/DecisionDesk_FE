@@ -24,7 +24,7 @@ The chat widget and `demo-site.html` are plain JS and are not part of this app (
 - [x] Document table: name, pages, size, status badge (PROCESSING / READY / FAILED), chunks, uploaded at
 - [x] Poll `GET /api/documents` every few seconds while any document is PROCESSING
 - [x] "x / 10 documents used"; disable upload at the limit
-- [x] Delete with confirm; reprocess button on FAILED with the reason (`PDF_NO_TEXT`, `DOCUMENT_PROCESSING_FAILED`)
+- [x] Delete with confirm; reprocess FAILED (with the reason: `PDF_NO_TEXT`, `DOCUMENT_PROCESSING_FAILED`) or READY documents
 - [x] Empty state for a new organization
 
 ## Step 4 — Assistant (FR-09, FR-10, FR-11) ✅

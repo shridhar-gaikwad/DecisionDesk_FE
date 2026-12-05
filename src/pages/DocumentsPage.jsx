@@ -85,6 +85,12 @@ export default function DocumentsPage() {
   };
 
   const handleReprocess = async (doc) => {
+    if (
+      doc.status === 'READY' &&
+      !window.confirm(`Re-read ${doc.filename}? Your assistant won't use it until processing finishes.`)
+    ) {
+      return;
+    }
     setBusyId(doc.id);
     try {
       await documentsApi.reprocess(doc.id);
@@ -162,7 +168,7 @@ export default function DocumentsPage() {
                   <td className="num">{doc.status === 'READY' ? doc.chunkCount : '—'}</td>
                   <td>{formatDateTime(doc.createdAt)}</td>
                   <td className="actions">
-                    {doc.status === 'FAILED' && (
+                    {doc.status !== 'PROCESSING' && (
                       <button
                         type="button"
                         className="secondary"
