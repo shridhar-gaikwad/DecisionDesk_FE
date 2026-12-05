@@ -29,5 +29,5 @@ export const assistantApi = {
 };
 
 export const usageApi = {
-  get: () => api.get('/api/usage'),
+  get: (days = 30) => api.get(`/api/usage?days=${days}`), // counts by outcome + recent questions
 };

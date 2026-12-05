@@ -34,9 +34,9 @@ The chat widget and `demo-site.html` are plain JS and are not part of this app (
 - [ ] Optional script embed (FR-27, Could)
 - [x] "Open assistant" link to `/a/{token}` in a new tab
 
-## Step 5 — Usage (FR-21) — needs backend usage endpoint
-- [ ] Totals: questions asked, answered, not covered by the knowledge base
-- [ ] Recent questions list
+## Step 5 — Usage (FR-21) ✅
+- [x] Totals: questions asked, answered, not covered by the knowledge base
+- [x] Recent questions list
 
 ## Step 6 — Polish
 - [ ] Loading and error states on every page, consistent toasts for success

@@ -161,3 +161,19 @@ label.checkbox input { width: auto; margin: 0; }
 .copy-field-label { font-size: 0.92rem; }
 .copy-field-head button { padding: 0.3rem 0.8rem; font-size: 0.85rem; }
 .copy-field input, .copy-field textarea { margin-top: 0; font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; font-size: 0.85rem; background: #fafbfc; }
+
+/* usage page */
+.segmented { display: inline-flex; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.segmented button { background: var(--surface); color: var(--muted); border-radius: 0; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
+.segmented button + button { border-left: 1px solid var(--border); }
+.segmented button.active { background: var(--primary); color: #fff; }
+.segmented button:hover:not(.active) { background: #f0f2f5; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0.8rem; margin: 1rem 0 1.5rem; transition: opacity 0.15s; }
+.stat-grid.loading { opacity: 0.5; }
+.stat { padding: 1rem; }
+.stat-label { font-size: 0.82rem; color: var(--muted); }
+.stat-value { font-size: 1.6rem; font-weight: 700; margin-top: 0.2rem; }
+.stat-note { font-size: 0.8rem; color: var(--muted); margin-top: 0.2rem; }
+.section-title { margin: 0 0 0.7rem; }
+.question-cell { max-width: 420px; word-break: break-word; }
